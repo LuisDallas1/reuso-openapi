@@ -50,7 +50,7 @@ As versões foram agrupadas por identificação de API. Para cada grupo, foi sel
 Foram considerados documentos que:
 
 1. Declarassem uma versão OpenAPI 3.0.x.
-2. Pudesse ser lidos pelo procedimento de análise.
+2. Pudessem ser lidos pelo procedimento de análise.
 3. Apresentassem pelo menos uma operação HTTP.
 4. Fossem aprovados na verificação estrutural baseada no esquema OpenAPI 3.0.
 
@@ -188,6 +188,8 @@ As tabelas e os gráficos serão gravados em:
 ```text
 reproducao/resultados/principal/
 ```
+
+Os gráficos gerados pelos scripts podem apresentar a palavra “preliminar” no título. Na execução com os comandos acima, eles são produzidos a partir dos dados selecionados e da análise principal informados nesses comandos.
 
 ### 6. Exportar os dados detalhados
 
